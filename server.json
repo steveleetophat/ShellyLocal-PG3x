@@ -1,0 +1,24 @@
+{
+  "name": "ShellyLocal",
+  "type": "python3",
+  "executable": "shellylocal-poly.py",
+  "install": "install.sh",
+  "description": "Local Shelly Gen2+ control for eisy/IoX with adaptive PG3x dynamic profiles and static-profile fallback.",
+  "notice": "Beta software. Local LAN use only. Not affiliated with Shelly Group or Universal Devices.",
+  "shortPoll": "10",
+  "longPoll": "300",
+  "testMode": false,
+  "logLevel": "INFO",
+  "profile_version": "0.1.13",
+  "version": "0.1.13",
+  "credits": [
+    {
+      "title": "ShellyLocal",
+      "author": "Steve Lee",
+      "version": "0.1.13",
+      "date": "2026-08-18",
+      "source": "https://github.com/steveleetophat/ShellyLocal-PG3x",
+      "license": "MIT"
+    }
+  ]
+}

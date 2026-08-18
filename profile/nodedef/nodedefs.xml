@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodeDefs>
+  <nodeDef id="shellycontroller" nls="shellycontroller">
+    <sts>
+      <st id="ST" editor="ONOFF" />
+      <st id="GV0" editor="RAW_INT" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="DISCOVER" />
+        <cmd id="BLUDISC" />
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellyswitch" nls="shellyswitch">
+    <sts>
+      <st id="ST" editor="ONOFF" />
+      <st id="GV0" editor="WATTS" />
+      <st id="GV1" editor="VOLTS" />
+      <st id="GV2" editor="AMPS" />
+      <st id="GV3" editor="WH" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="DON" />
+        <cmd id="DOF" />
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellyinput" nls="shellyinput">
+    <sts>
+      <st id="ST" editor="ONOFF" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellylight" nls="shellylight">
+    <sts>
+      <st id="ST" editor="PERCENT" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="DON" />
+        <cmd id="DOF" />
+        <cmd id="SET_LEVEL">
+          <p id="" editor="PERCENT" init="ST" />
+        </cmd>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellypm1" nls="shellypm1">
+    <sts>
+      <st id="ST" editor="WATTS" />
+      <st id="GV0" editor="VOLTS" />
+      <st id="GV1" editor="AMPS" />
+      <st id="GV2" editor="HERTZ" />
+      <st id="GV3" editor="WH" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomedevice" nls="bthomedevice">
+    <sts>
+      <st id="ST" editor="PERCENT" />
+      <st id="GV0" editor="DB" />
+      <st id="GV1" editor="ONOFF" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomebinary" nls="bthomebinary">
+    <sts>
+      <st id="ST" editor="ONOFF" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthometemp" nls="bthometemp">
+    <sts>
+      <st id="ST" editor="TEMP_C" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomehumidity" nls="bthomehumidity">
+    <sts>
+      <st id="ST" editor="HUMIDITY" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomelux" nls="bthomelux">
+    <sts>
+      <st id="ST" editor="LUX" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomepressure" nls="bthomepressure">
+    <sts>
+      <st id="ST" editor="PRESSURE" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomeangle" nls="bthomeangle">
+    <sts>
+      <st id="ST" editor="DEGREES" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomepercent" nls="bthomepercent">
+    <sts>
+      <st id="ST" editor="PERCENT" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="bthomegeneric" nls="bthomegeneric">
+    <sts>
+      <st id="ST" editor="RAW_DECIMAL" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellyrgb" nls="shellyrgb">
+    <sts>
+      <st id="ST" editor="PERCENT" />
+      <st id="GV0" editor="RGBBYTE" />
+      <st id="GV1" editor="RGBBYTE" />
+      <st id="GV2" editor="RGBBYTE" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="DON" />
+        <cmd id="DOF" />
+        <cmd id="SET_LEVEL">
+          <p id="" editor="PERCENT" init="ST" />
+        </cmd>
+        <cmd id="SET_RED">
+          <p id="" editor="RGBBYTE" init="GV0" />
+        </cmd>
+        <cmd id="SET_GREEN">
+          <p id="" editor="RGBBYTE" init="GV1" />
+        </cmd>
+        <cmd id="SET_BLUE">
+          <p id="" editor="RGBBYTE" init="GV2" />
+        </cmd>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellyrgbw" nls="shellyrgbw">
+    <sts>
+      <st id="ST" editor="PERCENT" />
+      <st id="GV0" editor="RGBBYTE" />
+      <st id="GV1" editor="RGBBYTE" />
+      <st id="GV2" editor="RGBBYTE" />
+      <st id="GV3" editor="RGBBYTE" />
+      <st id="GV4" editor="WATTS" />
+      <st id="GV5" editor="VOLTS" />
+      <st id="GV6" editor="AMPS" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="DON" />
+        <cmd id="DOF" />
+        <cmd id="SET_LEVEL">
+          <p id="" editor="PERCENT" init="ST" />
+        </cmd>
+        <cmd id="SET_RED">
+          <p id="" editor="RGBBYTE" init="GV0" />
+        </cmd>
+        <cmd id="SET_GREEN">
+          <p id="" editor="RGBBYTE" init="GV1" />
+        </cmd>
+        <cmd id="SET_BLUE">
+          <p id="" editor="RGBBYTE" init="GV2" />
+        </cmd>
+        <cmd id="SET_WHITE">
+          <p id="" editor="RGBBYTE" init="GV3" />
+        </cmd>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellycct" nls="shellycct">
+    <sts>
+      <st id="ST" editor="PERCENT" />
+      <st id="GV0" editor="KELVIN" />
+      <st id="GV1" editor="WATTS" />
+      <st id="GV2" editor="VOLTS" />
+      <st id="GV3" editor="AMPS" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="DON" />
+        <cmd id="DOF" />
+        <cmd id="SET_LEVEL">
+          <p id="" editor="PERCENT" init="ST" />
+        </cmd>
+        <cmd id="SET_CT">
+          <p id="" editor="KELVIN" init="GV0" />
+        </cmd>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellycover" nls="shellycover">
+    <sts>
+      <st id="ST" editor="PERCENT" />
+      <st id="GV0" editor="WATTS" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="OPEN" />
+        <cmd id="CLOSE" />
+        <cmd id="STOP" />
+        <cmd id="SET_POS">
+          <p id="" editor="PERCENT" init="ST" />
+        </cmd>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellyem1" nls="shellyem1">
+    <sts>
+      <st id="ST" editor="WATTS" />
+      <st id="GV0" editor="VOLTS" />
+      <st id="GV1" editor="AMPS" />
+      <st id="GV2" editor="HERTZ" />
+      <st id="GV3" editor="RAW_DECIMAL" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+  <nodeDef id="shellydevice" nls="shellydevice">
+    <sts>
+      <st id="ST" editor="ONOFF" />
+      <st id="GV0" editor="DB" />
+      <st id="GV1" editor="RAW_INT" />
+      <st id="GV2" editor="HOURS" />
+      <st id="GV3" editor="RAW_INT" />
+      <st id="GV4" editor="ONOFF" />
+    </sts>
+    <cmds>
+      <accepts>
+        <cmd id="QUERY" />
+      </accepts>
+    </cmds>
+  </nodeDef>
+</nodeDefs>

@@ -1,0 +1,102 @@
+ND-shellycontroller-NAME = Shelly Local
+ST-shellycontroller-ST-NAME = Status
+ST-shellycontroller-GV0-NAME = Devices
+ND-shellyswitch-NAME = Shelly Relay
+ST-shellyswitch-ST-NAME = Status
+ST-shellyswitch-GV0-NAME = Power
+ST-shellyswitch-GV1-NAME = Voltage
+ST-shellyswitch-GV2-NAME = Current
+ST-shellyswitch-GV3-NAME = Energy
+ND-shellyinput-NAME = Shelly Input
+ST-shellyinput-ST-NAME = State
+ND-shellylight-NAME = Shelly Dimmer
+ST-shellylight-ST-NAME = Brightness
+ND-shellypm1-NAME = Shelly Power Meter
+ST-shellypm1-ST-NAME = Power
+ST-shellypm1-GV0-NAME = Voltage
+ST-shellypm1-GV1-NAME = Current
+ST-shellypm1-GV2-NAME = Frequency
+ST-shellypm1-GV3-NAME = Energy
+CMD-DISCOVER-NAME = Discover
+CMD-QUERY-NAME = Query
+CMD-DON-NAME = On
+CMD-DOF-NAME = Off
+CMD-SET_LEVEL-NAME = Set Level
+
+ND-bthomedevice-NAME = Shelly BLU Device
+ST-bthomedevice-ST-NAME = Battery
+ST-bthomedevice-GV0-NAME = Signal
+ST-bthomedevice-GV1-NAME = Paired
+
+ND-bthomebinary-NAME = BLU Binary Sensor
+ST-bthomebinary-ST-NAME = State
+
+ND-bthometemp-NAME = BLU Temperature
+ST-bthometemp-ST-NAME = Temperature
+
+ND-bthomehumidity-NAME = BLU Humidity
+ST-bthomehumidity-ST-NAME = Humidity
+
+ND-bthomelux-NAME = BLU Illuminance
+ST-bthomelux-ST-NAME = Illuminance
+
+ND-bthomepressure-NAME = BLU Pressure
+ST-bthomepressure-ST-NAME = Pressure
+
+ND-bthomeangle-NAME = BLU Angle
+ST-bthomeangle-ST-NAME = Angle
+
+ND-bthomepercent-NAME = BLU Percent Sensor
+ST-bthomepercent-ST-NAME = Value
+
+ND-bthomegeneric-NAME = BLU Sensor
+ST-bthomegeneric-ST-NAME = Value
+
+CMD-BLUDISC-NAME = Discover BLU Devices
+
+ND-shellyrgb-NAME = Shelly RGB
+ST-shellyrgb-ST-NAME = Brightness
+ST-shellyrgb-GV0-NAME = Red
+ST-shellyrgb-GV1-NAME = Green
+ST-shellyrgb-GV2-NAME = Blue
+ND-shellyrgbw-NAME = Shelly RGBW
+ST-shellyrgbw-ST-NAME = Brightness
+ST-shellyrgbw-GV0-NAME = Red
+ST-shellyrgbw-GV1-NAME = Green
+ST-shellyrgbw-GV2-NAME = Blue
+ST-shellyrgbw-GV3-NAME = White
+ST-shellyrgbw-GV4-NAME = Power
+ST-shellyrgbw-GV5-NAME = Voltage
+ST-shellyrgbw-GV6-NAME = Current
+ND-shellycct-NAME = Shelly Tunable White
+ST-shellycct-ST-NAME = Brightness
+ST-shellycct-GV0-NAME = Color Temperature
+ST-shellycct-GV1-NAME = Power
+ST-shellycct-GV2-NAME = Voltage
+ST-shellycct-GV3-NAME = Current
+ND-shellycover-NAME = Shelly Cover
+ST-shellycover-ST-NAME = Position
+ST-shellycover-GV0-NAME = Power
+ND-shellyem1-NAME = Shelly Energy Meter
+ST-shellyem1-ST-NAME = Active Power
+ST-shellyem1-GV0-NAME = Voltage
+ST-shellyem1-GV1-NAME = Current
+ST-shellyem1-GV2-NAME = Frequency
+ST-shellyem1-GV3-NAME = Power Factor
+CMD-SET_RED-NAME = Set Red
+CMD-SET_GREEN-NAME = Set Green
+CMD-SET_BLUE-NAME = Set Blue
+CMD-SET_WHITE-NAME = Set White
+CMD-SET_CT-NAME = Set Color Temperature
+CMD-OPEN-NAME = Open
+CMD-CLOSE-NAME = Close
+CMD-STOP-NAME = Stop
+CMD-SET_POS-NAME = Set Position
+
+ND-shellydevice-NAME = Shelly Device
+ST-shellydevice-ST-NAME = Online
+ST-shellydevice-GV0-NAME = WiFi Signal
+ST-shellydevice-GV1-NAME = Generation
+ST-shellydevice-GV2-NAME = Uptime (hours)
+ST-shellydevice-GV3-NAME = Free RAM KB
+ST-shellydevice-GV4-NAME = Authentication Enabled

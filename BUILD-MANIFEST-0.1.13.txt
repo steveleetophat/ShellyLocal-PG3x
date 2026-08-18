@@ -1,0 +1,68 @@
+ShellyLocal PG3x 0.1.13 Build Manifest
+========================================
+
+Base: ShellyLocal 0.1.12
+Build date: 2026-08-18
+
+Validation completed:
+- Python syntax compile: PASS (10 Python files)
+- nodedefs.xml parse: PASS
+- editors.xml parse: PASS
+- server.json/version metadata: PASS
+- Static driver/UOM/command/NLS consistency validator: PASS
+- Dynamic-profile capability mock tests: PASS
+- Dynamic filtered-driver publish mock test: PASS
+- CONFIGDONE/profile/startup lifecycle mock test: PASS
+
+Runtime validation still required on the actual system:
+- eisy/PG3x JSON dynamic-profile update
+- IoX Admin Console node/control behavior
+- UD Mobile synchronization
+- Real Shelly device status/control
+
+SHA-256 file hashes:
+4c4ae18ce4891a2040bd61feb923bd7f3f7f8cc38efd6748952b9ed022f655d1  .gitignore
+49f0e9ab09f41569ca65555802ebbb54ddec90e253d918bd06fa7224dbb7af08  CHANGELOG.md
+5eda81d44efbb8d41214f3e269bc22a9f2063f05e3a826c40a985044a5bfcd0c  GITHUB-AND-PG3X-INSTALL.md
+ddaa11178eff4d99745adf8210038a38f81d8030cae4ac7996282544b9ed050e  LICENSE
+f15510f02822b018aaddb73ffa06fc22e4a544a544019a42911ba995ac5c6d18  POLYGLOT_CONFIG.md
+295f05230a20255c3d8668ad71f15cffd9af0cc73d1399c8cb28fd3c7b8e2f46  README.md
+dff74562770893b49938af833a903ff0c3786d2653ef427bbdabb68db91ebfe8  ShellyLocal-0.1.13-Quick-Start.txt
+1f6b08a4a09c5342c5836513982702fa9acf19a767812f2a07f3ef26b91b4cae  docs/BLU-BTHOME.md
+d8496e0dcda4a7650af413aaffce55c4fd84a370ede9d09f54c6135931c56edd  docs/CONFIGURATION.md
+0263d7044196a829e1f6fe80f6986b1fb9747a8434c4b41d98a380407e6dbc12  docs/DYNAMIC-PROFILES-0.1.13.md
+99f70368c220c82fc6f6368b410e1462f9d38eac730558a560eda77fdbecc841  docs/PROFILE-COMPATIBILITY-0.1.10.md
+09eff6c0183f34b98e994878c13715586247b4ba76d670955bf37a8f1382678e  docs/PROFILE-COMPATIBILITY-0.1.11.md
+b7eab205737e94ed9933b11982cc05fe78241f066eb6302c76058a265f49b94f  docs/PROFILE-COMPATIBILITY-0.1.12.md
+d4252e85302051365f84e3a41590c686ff38a3877c4d5d2072dee10af90f6b43  docs/STORE-FIELDS.md
+d3d3dbebba99c26214c935900c2d2fa8f2ba31675b1f0ce2456d708ee4fb42de  docs/TEST-PLAN.md
+72592503bccfaf745932fd48a657a418ac99b5756adff825185a7cdd6e8d5443  docs/TROUBLESHOOTING.md
+8f8ba464c4b795a4180dce9c44c8ac397ec04d1861bfb6c907eef2ac2e52cb99  docs/UPDATE-FROM-0.1.1.md
+783500db8f68c3f9620585d84c19111bbbc6c636403d1280fd27f825bf549374  docs/UPDATE-TO-0.1.10.md
+c7de73d3d6b339819f9480faa548bec19f503f8367417053d29df0898f8b2845  docs/UPDATE-TO-0.1.11.md
+9bf9d3d3b1358addd8eea8809319201dd5d2e14b9e584f1b697b3d429c114c8d  docs/UPDATE-TO-0.1.12.md
+02819b22a83e808eecb79a5f866e55c0430bfd52fd8ddefdc42c52b580120690  docs/UPDATE-TO-0.1.13.md
+6d3377056386c3b31c076242914bb4680e090c56b1f8fbef672bd59aee851bc3  docs/UPDATE-TO-0.1.3.md
+6b38b194720b33df09e3e916ab66a2c94e4a2c7daa8be112f6789aa834d78bde  docs/UPDATE-TO-0.1.4.md
+05a4b0e5e1918dce7726b393338f2f36018fff4058847ad39474dd379e29f50b  docs/UPDATE-TO-0.1.5.md
+db545e25dd7c335d5fa2fe39bb0340ffc66d88cdbfe1f0887435ef9cc790e43c  docs/UPDATE-TO-0.1.6.md
+3a883d2d99d89e3acd5ead2b14883bf152efbb35c334e8d851ea7e8a4029c026  docs/UPDATE-TO-0.1.7.md
+318f10b5033a871fa149f2481648407f5200cb8f925d0a5b75b422e83f85b7d0  docs/UPDATE-TO-0.1.8.md
+6b70d32cc8ed4adef424e475ad846171d7d6cc1a530716c9fc2ab74f5390382f  docs/UPDATE-TO-0.1.9.md
+7b28bc9a43b5db5b0d22e9be3c099230637c096ba6c0cf8ab7712696067e376a  install.sh
+b57561f3d3feb8a2c0a2c5d463584d18576369eaf5dc31d07b63252885a15a78  nodes/__init__.py
+83badbdaec610080e340af4d7cd0a2f1984b8d0f3534f55faa082bd919d54f16  nodes/bthome_nodes.py
+7384c2d13b9fad4ea2df9c485d7ae04dd2d57ae040fa0da17a94d50a1d26e793  nodes/controller.py
+29815863c743b9fb27d788750ed4b8c5b290de2fefd8b61345df353d87822bf1  nodes/device_nodes.py
+36f95a75341b9ff6f1bc5a3903463eb3db57bbf953cfd62afee9d0300661281f  nodes/device_primary.py
+cf039842f5f1d6be88e6f7e39aa1c4fb807d584120f727257c349d3e88fb7009  nodes/discovery.py
+002588314eee829ec47dd91dbfad5109e296d38331d1b8b9bb90d07c6858e160  nodes/dynamic_profile.py
+2decd30256c4b86330562dff89a883add32297a00b8f2e039dbf2fa746355492  nodes/rpc.py
+2492ae17ccbbcc9e6fc9428f83716dad4ee7bc2e650866e73ae805881c7a088b  nodes/websocket_listener.py
+71820e7066d2954cff446d64379dd7f51b7331205939ea4c6591c02579c19093  profile/editor/editors.xml
+f1cc74e88bc4ad4dc69078cc7f654c222c85a1ce75cf3d4bfb39249aceeaec60  profile/nls/en_us.txt
+8d7f46a8c7168a91ee588d0d60cb130b77a2c991dba7c1870ad3806536bf4a19  profile/nodedef/nodedefs.xml
+976e7492a0ab4e0e742f1c8af5c345fde0d450bfb22c01b0e40c4cf80a42cd10  profile/version.txt
+2401799f2f6ec6d462cbd8f67319485ee1184304cc8167de49913d2bddc7ee22  requirements.txt
+d9cce352879e00b8413a657e93cebfaec3f2bed351e7fc88443a188301482d87  server.json
+efe6b99c67f29a5a95dd2c4229b42fc67da0a1703b3c62bc9509f33ac2677da5  shellylocal-poly.py

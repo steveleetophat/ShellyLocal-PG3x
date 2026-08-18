@@ -1,0 +1,49 @@
+SHELLYLOCAL 0.1.13 — QUICK START
+
+BASE
+- Built from ShellyLocal 0.1.12.
+- Adds PG3x Dynamic Profiles with a static-profile fallback.
+
+GITHUB
+1. Extract ShellyLocal-PG3x-0.1.13.zip.
+2. Upload ALL extracted files/folders to the ROOT of your existing ShellyLocal-PG3x repository.
+3. Commit/push to the main branch.
+
+PG3x LOCAL STORE
+4. Set Profile Version to: 0.1.13
+5. Set Free/Perpetual purchase-option Version to: 0.1.13
+6. Keep executable: shellylocal-poly.py
+7. Keep install script: install.sh
+8. Keep short poll: 10 and long poll: 300
+
+FIRST TEST
+9. For the first dynamic-profile test, use a clean test installation if practical.
+10. Start with manual_ips blank and verify the controller synchronizes in UD Mobile.
+11. Then use Custom Parameters:
+
+{
+  "manual_ips": "YOUR_SHELLY_IP",
+  "username": "",
+  "password": "",
+  "rpc_timeout": "3.5",
+  "discovery_seconds": "4"
+}
+
+12. Restart or run Discover.
+13. In the PG3x log look for:
+    Dynamic profiles enabled
+    and, when applicable:
+    Installed dynamic nodedef ...
+14. Verify the device parent, component nodes, controls, telemetry, and UD Mobile sync.
+
+FALLBACK TEST
+- To force the old/static profile path for comparison, add:
+  "dynamic_profiles": "false"
+  then restart.
+
+Full details:
+- README.md
+- docs/DYNAMIC-PROFILES-0.1.13.md
+- docs/UPDATE-TO-0.1.13.md
+- docs/TEST-PLAN.md
+- GITHUB-AND-PG3X-INSTALL.md
